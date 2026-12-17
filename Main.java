@@ -11,7 +11,7 @@ public class DBConnection {
     private static final String USER = "root";
 
     // Keep your actual password only in your local file.
-    private static final String PASSWORD = "@Javaintern26";
+    private static final String PASSWORD = "your_password";
 
     // Prevent object creation
     private DBConnection() {
