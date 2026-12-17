@@ -1,44 +1,45 @@
 # Student Management System
 
-## Project Description
-The Student Management System is a Java-based console application used to manage student records. It allows users to add, view, update, and delete student information using a MySQL database.
+## Project Overview
+A console-based Student Management System developed using Java, MySQL, and JDBC.
+
+## Features
+- Add Student
+- View Students
+- Update Student Details
+- Delete Student
+- Input Validation
+- Database Connectivity
 
 ## Technologies Used
 - Java
 - MySQL
 - JDBC
 - VS Code
+- MySQL Workbench
 
-## Features
-1. Add Student
-2. View Students
-3. Update Student
-4. Delete Student
-5. Exit Application
-
-## Database Details
+## Database Design
 Database Name: `student_management`
 
 Table Name: `students`
 
-Table Columns:
-- roll_no (Primary Key)
-- name
-- course
+| Column | Data Type |
+|---|---|
+| roll_no | INT (Primary Key) |
+| name | VARCHAR(100) |
+| course | VARCHAR(100) |
 
 ## Project Structure
 - Main.java
 - DBConnection.java
-- lib/mysql-connector-j-26.10.0.jar
 - README.md
+- lib/mysql-connector-j-26.10.0.jar
 
-## How to Run
-1. Install Java and MySQL.
-2. Create the database `student_management`.
-3. Create the `students` table.
-4. Configure MySQL credentials in `DBConnection.java`.
-5. Add MySQL Connector/J to the project classpath.
-6. Run `Main.java`.
+## Testing
+All four CRUD operations have been tested successfully.
 
-## Author
-Java Developer Intern
+## Organization
+AI Tech Gen Technologies
+
+## Internship
+Java Developer Internship – 1 Month
